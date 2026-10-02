@@ -1,2 +1,2 @@
 # weather-app
-I will be making a weather web app
+I will be making a weather web app.
